@@ -22,7 +22,7 @@ CPing 是一个基于 systemd 的持续 ping 监控工具，支持按时间段�
 
 1. 下载脚本：
 ```bash
-git clone https://github.com/MasterKe2003/cping.git
+git clone https://github.com/catchx17/cping.git
 cd cping
 ```
 
@@ -139,13 +139,9 @@ cping update
 systemctl restart cping
 ```
 
-## 作者
-
-@MasterKe(http://masterke.cn)
-
 ## 源码
 
-https://github.com/MasterKe2003/cping
+https://github.com/catchx17/cping
 
 ## 许可证
 
